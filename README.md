@@ -2,9 +2,11 @@
 
 1. Install docker
 2. Install kind
-3. Install kubectl
-4. Create a cluster config file
-5. commands for cluster creation using kind:
+link: https://kind.sigs.k8s.io/docs/user/quick-start/
+4. Install kubectl
+link: https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
+5. Create a cluster config file
+6. commands for cluster creation using kind:
 kind create cluster --name=cluster-name --config=config.yml
      kind get clusters
 
